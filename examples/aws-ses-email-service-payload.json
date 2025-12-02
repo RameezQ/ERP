@@ -1,0 +1,29 @@
+{
+  "companyId": "your-company-id-here",
+  "serviceName": "AWS SES Service",
+  "description": "Production AWS SES email service",
+  "serviceType": "aws-ses",
+  "emailConfig": {
+    "fromName": "Your Company Name",
+    "fromEmail": "noreply@yourcompany.com",
+    "replyTo": "support@yourcompany.com",
+    "templates": {
+      "header": "",
+      "footer": "",
+      "signature": ""
+    },
+    "rateLimit": {
+      "perMinute": 60,
+      "perHour": 1000,
+      "perDay": 10000
+    }
+  },
+  "awsSesConfig": {
+    "region": "us-east-1",
+    "accessKeyId": "AKIAIOSFODNN7EXAMPLE",
+    "secretAccessKey": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+    "sourceArn": "arn:aws:ses:us-east-1:123456789012:identity/example.com"
+  },
+  "isDefault": true,
+  "isActive": true
+}
